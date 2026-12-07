@@ -156,7 +156,7 @@ Figma
       class="profile-image"
       alt="Coordinator profile picture"
     />
-    <div class="coordinator-name">Co-ordintor - Raviprasath</div>
+    <div class="coordinator-name">Co-ordintor - Sanjana Singh</div>
   </div>
 </div>
 
