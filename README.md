@@ -439,7 +439,9 @@ Figma
 </div>
 ....
 # OUTPUT:
-<img width="1600" height="955" alt="WhatsApp Image 2026-12-07 at 3 37 33 PM" src="https://github.com/user-attachments/assets/a6a4d27a-4004-4004-a2da-5a304e63612c" />
+
+![alt text](<WhatsApp Image 2026-12-07 at 3.37.33 PM (1).jpeg>)
+
 
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
