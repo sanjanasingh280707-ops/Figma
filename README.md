@@ -253,7 +253,7 @@ Figma
     class="events-image"
     alt="Sports day events illustration"
   />
-  <p class="coordinator-name">Co-ordintor - Raviprasath</p>
+  <p class="coordinator-name">Co-ordintor - Sanjana Singh</p>
 </div>
 
 # Event Registration page
@@ -353,7 +353,7 @@ Figma
     
     <button type="submit" class="submit-button" aria-label="Submit registration"></button>
   </form>
-  <p class="coordinator-info">Co-ordintor - Raviprasath</p>
+  <p class="coordinator-info">Co-ordintor - Sanjana Singh</p>
 </div>
 
 # About
@@ -435,7 +435,7 @@ Figma
     <br />
     for your support
   </p>
-  <p class="coordinator-info">Co-ordintor - Raviprasath</p>
+  <p class="coordinator-info">Co-ordintor - Sanjana Singh</p>
 </div>
 ....
 # OUTPUT:
