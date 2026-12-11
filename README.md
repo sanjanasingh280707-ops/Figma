@@ -29,7 +29,7 @@ Publish the website in the given URL.
 Figma
 
 # CODE:
-....
+````
 # Home page
 
 <style>
@@ -437,7 +437,7 @@ Figma
   </p>
   <p class="coordinator-info">Co-ordintor - Sanjana Singh</p>
 </div>
-....
+````
 # OUTPUT:
 
 ![alt text](<WhatsApp Image 2026-12-07 at 3.37.33 PM (1).jpeg>)
